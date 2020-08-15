@@ -299,4 +299,15 @@ PART2. HEURISTICS AND BIASES
 
 /ANCHORING AS ADJUSTMENT/
 
+(p.121) People adjust less (stay closer to the anchor) when their mental resources are depleted, either because their memory is loaded with digits or because they are slightly drunk. Insufficient adjustment is a failure of a weak or lazy System 2. 
+
+(p.123) We saw earlier that any prime will tend to evoke information that is compatible with it. Suggestion and anchoring are both explained by the same automatic operation of System 1. 
+
+/THE ANCHORING INDEX/
+
+(p.
+
+11/ THE 
+-------------
+
 (p.
